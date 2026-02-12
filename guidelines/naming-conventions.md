@@ -4,6 +4,11 @@ project_name={}
 
 Clear, consistent naming is essential for maintainable code. Names should reveal intent and be self-documenting.
 
+
+**CRITICAL RULE: NEVER use "any" type for something. ALWAYS use unknown or/and known schema to parse it!!**
+
+this is some of the most important rules that i have!
+
 ## General Principles
 
 ### 1. Intention-Revealing Names

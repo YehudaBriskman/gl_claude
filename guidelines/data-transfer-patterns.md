@@ -6,6 +6,10 @@ This document defines standard patterns for data transfer across the {project_na
 
 ## Principles
 
+**CRITICAL RULE: NEVER use "any" type for something. ALWAYS use unknown or/and known schema to parse it!!**
+
+this is some of the most important rules that i have!
+
 1. **Consistency**: All services use the same response format
 2. **Type Safety**: Leverage TypeScript and `@{project_name}/types` package
 3. **Clarity**: Responses are self-documenting

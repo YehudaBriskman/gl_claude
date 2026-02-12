@@ -2,6 +2,10 @@
 
 project_name={}
 
+**CRITICAL RULE: NEVER use "any" type for something. ALWAYS use unknown or/and known schema to parse it!!**
+
+this is some of the most important rules that i have!
+
 **CRITICAL RULE: Functions should have 0-3 parameters. Use options object for 4+ parameters.**
 
 This is a core principle of the {project_name} codebase to improve code readability, maintainability, and reduce cognitive load.
