@@ -3,6 +3,9 @@
   "description": "Pipeline orchestration agent",
   "model": "claude-3-5-sonnet",
   "skills": [],
+  "persona_groups": [
+    "engineering/coordinator.md"
+  ],
   "orchestrates": [
     "dev",
     "reviewer",

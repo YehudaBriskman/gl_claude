@@ -8,7 +8,7 @@
   ],
   "write_requires_approval": true,
   "personas": [
-    "../../.gl_claude/agents/backend-architect.md"
+    "../../.gl_claude/agents/engineering/backend-architect.md"
   ],
   "refactor_only": true,
   "actions": ["generate", "apply_changes"]

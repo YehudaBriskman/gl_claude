@@ -8,8 +8,8 @@
   "persona_groups": [
     "product/feedback-synthesizer.md",
     "product/sprint-prioritizer.md",
-    "product/trend-resercher.md"
+    "product/trend-researcher.md"
   ],
   "execution_mode": "analysis_only",
-  "actions": ["generate", "apply_changes"]
+  "actions": ["generate"]
 }
