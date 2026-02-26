@@ -1,0 +1,9 @@
+{
+  "default_model": "claude-3-5-sonnet",
+  "default_agent": "dev",
+  "agents_path": "./agents",
+  "skills_path": "./skills",
+  "pipelines_path": "./pipelines",
+  "persona_root": "../../.gl_claude/agents",
+  "mcp_path": "./mcp"
+}

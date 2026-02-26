@@ -1,0 +1,13 @@
+{
+  "name": "coordinator",
+  "description": "Pipeline orchestration agent",
+  "model": "claude-3-5-sonnet",
+  "skills": [],
+  "orchestrates": [
+    "dev",
+    "reviewer",
+    "approver",
+    "refactor"
+  ],
+  "actions": ["generate", "apply_changes"]
+}

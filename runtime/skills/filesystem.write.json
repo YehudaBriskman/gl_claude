@@ -1,0 +1,9 @@
+{
+  "name": "filesystem.write",
+  "type": "mcp",
+  "server": "filesystem",
+  "permissions": {
+    "read": true,
+    "write": true
+  }
+}

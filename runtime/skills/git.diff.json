@@ -1,0 +1,5 @@
+{
+  "name": "git.diff",
+  "type": "local",
+  "description": "Allows git diff inspection only"
+}

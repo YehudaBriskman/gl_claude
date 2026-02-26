@@ -1,0 +1,8 @@
+{
+  "level": "info",
+  "append_only": true,
+  "log_pipeline_transitions": true,
+  "log_agent_outputs": true,
+  "log_git_operations": true,
+  "log_state_updates": true
+}

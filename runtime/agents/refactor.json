@@ -1,0 +1,15 @@
+{
+  "name": "refactor",
+  "description": "Refactoring-only agent",
+  "model": "claude-3-5-sonnet",
+  "skills": [
+    "filesystem.read",
+    "git.diff"
+  ],
+  "write_requires_approval": true,
+  "personas": [
+    "../../.gl_claude/agents/backend-architect.md"
+  ],
+  "refactor_only": true,
+  "actions": ["generate", "apply_changes"]
+}

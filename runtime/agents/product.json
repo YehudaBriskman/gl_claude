@@ -1,0 +1,15 @@
+{
+  "name": "product",
+  "description": "Autonomous product strategy and planning agent",
+  "model": "claude-3-5-sonnet",
+  "skills": [
+    "filesystem.read"
+  ],
+  "persona_groups": [
+    "product/feedback-synthesizer.md",
+    "product/sprint-prioritizer.md",
+    "product/trend-resercher.md"
+  ],
+  "execution_mode": "analysis_only",
+  "actions": ["generate", "apply_changes"]
+}

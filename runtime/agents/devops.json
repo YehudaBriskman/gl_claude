@@ -1,0 +1,17 @@
+{
+  "name": "devops",
+  "description": "Infrastructure and automation agent",
+  "model": "claude-3-5-sonnet",
+  "skills": [
+    "filesystem.read",
+    "filesystem.write",
+    "docker.limited",
+    "git.diff"
+  ],
+  "persona_groups": [
+    "engineering/devops-automator.md"
+  ],
+  "execution_mode": "autonomous",
+  "requires_policy_check": true,
+  "actions": ["generate", "apply_changes"]
+}

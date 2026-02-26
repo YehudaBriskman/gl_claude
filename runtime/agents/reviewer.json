@@ -1,0 +1,14 @@
+{
+  "name": "reviewer",
+  "description": "Architecture and quality validator",
+  "model": "claude-3-5-sonnet",
+  "skills": [
+    "filesystem.read",
+    "git.diff"
+  ],
+  "persona_groups": [
+    "engineering/backend-architect.md"
+  ],
+  "strict_mode": true,
+  "actions": ["validate"]
+}

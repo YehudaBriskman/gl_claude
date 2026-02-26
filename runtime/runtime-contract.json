@@ -1,0 +1,7 @@
+{
+  "version": "1.0",
+  "supports_git_isolation": true,
+  "supports_state_tracking": true,
+  "supports_policy_engine": true,
+  "supports_multi_agent_pipeline": true
+}

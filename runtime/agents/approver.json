@@ -1,0 +1,8 @@
+{
+  "name": "approver",
+  "description": "Policy enforcement engine",
+  "model": "claude-3-5-sonnet",
+  "policy_file": "../execution/approval-policy.json",
+  "mode": "automatic",
+  "actions": ["check_policy"]
+}

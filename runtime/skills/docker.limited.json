@@ -1,0 +1,10 @@
+{
+  "name": "docker.limited",
+  "type": "mcp",
+  "server": "docker",
+  "allowed_commands": [
+    "ps",
+    "logs",
+    "inspect"
+  ]
+}

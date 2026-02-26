@@ -1,0 +1,17 @@
+{
+  "name": "dev-ai",
+  "description": "AI feature development agent",
+  "model": "claude-3-5-sonnet",
+  "skills": [
+    "filesystem.read",
+    "filesystem.write",
+    "git.diff"
+  ],
+  "persona_groups": [
+    "engineering/ai-engineer.md",
+    "engineering/backend-architect.md"
+  ],
+  "execution_mode": "autonomous",
+  "requires_policy_check": true,
+  "actions": ["generate", "apply_changes"]
+}

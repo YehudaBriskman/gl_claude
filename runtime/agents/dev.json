@@ -1,0 +1,18 @@
+{
+  "name": "dev",
+  "description": "Autonomous software development agent",
+  "model": "claude-3-5-sonnet",
+  "skills": [
+    "filesystem.read",
+    "filesystem.write",
+    "git.diff"
+  ],
+  "persona_groups": [
+    "engineering/backend-architect.md",
+    "engineering/frontend-developer.md",
+    "engineering/rapid-prototyper.md"
+  ],
+  "execution_mode": "autonomous",
+  "requires_policy_check": true,
+  "actions": ["generate", "apply_changes", "refactor"]
+}

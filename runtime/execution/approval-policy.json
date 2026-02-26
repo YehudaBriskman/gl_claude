@@ -1,0 +1,10 @@
+{
+  "restricted_paths": [
+    "/infra",
+    "/docker",
+    "/.github",
+    "/migrations"
+  ],
+  "max_lines_without_manual": 50,
+  "require_manual_confirmation": true
+}

@@ -1,0 +1,9 @@
+{
+  "require_isolation": true,
+  "protected_branches": ["main", "master"],
+  "auto_create_branch": true,
+  "branch_prefix": "ai-auto/",
+  "commit_prefix": "[AI-AUTO]",
+  "delete_branch_on_failure": false,
+  "allow_auto_merge": false
+}
