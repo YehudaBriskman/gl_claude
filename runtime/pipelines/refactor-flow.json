@@ -1,0 +1,33 @@
+{
+  "name": "refactor-flow",
+  "mode": "autonomous",
+  "git": {
+    "isolation": true,
+    "branch_prefix": "ai-auto/refactor/"
+  },
+  "steps": [
+    {
+      "agent": "refactor",
+      "action": "generate",
+      "produces": "diff"
+    },
+    {
+      "agent": "reviewer",
+      "action": "validate",
+      "consumes": "diff",
+      "produces": "review_report"
+    },
+    {
+      "agent": "approver",
+      "action": "check_policy",
+      "consumes": ["diff", "review_report"],
+      "produces": "approval_status"
+    },
+    {
+      "agent": "refactor",
+      "action": "apply_changes",
+      "condition": "approval_status == approved"
+    }
+  ],
+  "rollback_on_failure": true
+}

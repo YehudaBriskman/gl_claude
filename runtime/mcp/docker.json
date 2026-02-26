@@ -1,0 +1,7 @@
+{
+  "type": "mcp",
+  "server_name": "docker",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-docker"],
+  "allowed_commands": ["ps", "logs", "inspect"]
+}
