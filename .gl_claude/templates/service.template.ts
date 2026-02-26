@@ -1,4 +1,4 @@
-project_name={}
+project_name={project_name}
 
 /**
  * Service Template for {project_name} Backend/Auth Services

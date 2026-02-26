@@ -1,4 +1,4 @@
-project_name={}
+project_name={project_name}
 
 /**
  * React Component Template for {project_name} Frontend

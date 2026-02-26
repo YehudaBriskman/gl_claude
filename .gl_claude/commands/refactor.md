@@ -2,7 +2,7 @@
 description: Refactor code to follow project standards and improve maintainability
 ---
 
-project_name={}
+project_name={project_name}
 
 Refactor the provided code to align with {project_name} project standards. Focus on:
 

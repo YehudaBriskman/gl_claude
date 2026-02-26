@@ -1,5 +1,5 @@
 
-project_name={}
+project_name={project_name}
 
 /**
  * API Client Template for {project_name} Frontend

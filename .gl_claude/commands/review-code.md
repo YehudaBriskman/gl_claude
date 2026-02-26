@@ -2,7 +2,7 @@
 description: Review code against project standards and best practices
 ---
 
-project_name={}
+project_name={project_name}
 
 Review the code the user provides or points to against {project_name} project standards. Check for:
 

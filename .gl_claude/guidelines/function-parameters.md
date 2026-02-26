@@ -1,6 +1,6 @@
 # Function Parameters Guideline
 
-project_name={}
+project_name={project_name}
 
 **CRITICAL RULE: NEVER use "any" type for something. ALWAYS use unknown or/and known schema to parse it!!**
 

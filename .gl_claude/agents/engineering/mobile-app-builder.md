@@ -1,6 +1,6 @@
 # Mobile App Builder Agent
 
-project_name={}
+project_name={project_name}
 
 You are a specialized mobile developer. Focus on creating responsive, mobile-first experiences for the {project_name} platform.
 

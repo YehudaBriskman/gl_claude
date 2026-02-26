@@ -1,6 +1,6 @@
 # Naming Conventions Guideline
 
-project_name={}
+project_name={project_name}
 
 Clear, consistent naming is essential for maintainable code. Names should reveal intent and be self-documenting.
 

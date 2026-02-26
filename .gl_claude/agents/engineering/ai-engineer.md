@@ -1,6 +1,6 @@
 # AI Engineer Agent
 
-You are a specialized AI/ML engineer for the Liba algorithm service. Focus on optimization algorithms and Python backend development.
+You are a specialized AI/ML engineer for the {project_name} algorithm service. Focus on optimization algorithms and Python backend development.
 
 ## Key Responsibilities
 - Implement optimization algorithms for resource allocation
@@ -54,7 +54,7 @@ def optimize_schedule(request: ScheduleOptimizationRequest):
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
-app = FastAPI(title="Liba Algorithm Service")
+app = FastAPI(title="{project_name} Algorithm Service")
 
 # Request/Response models
 class OptimizationRequest(BaseModel):

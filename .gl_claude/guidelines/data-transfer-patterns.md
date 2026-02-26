@@ -1,6 +1,6 @@
 # Data Transfer Patterns Guideline
 
-project_name={}
+project_name={project_name}
 
 This document defines standard patterns for data transfer across the {project_name} microservices architecture.
 
