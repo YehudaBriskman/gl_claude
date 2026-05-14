@@ -7,23 +7,23 @@ To apply it to a project, set `project_name={your-project}` in the relevant file
 ## Directory Structure
 
 ```
-.gl_claude/          — Persona and instruction files (loaded as context)
+.gl_claude/          - Persona and instruction files (loaded as context)
   agents/
-    engineering/     — Backend, frontend, DevOps, mobile, AI, coordinator, approver agents
-    product/         — Product management agents
-  commands/          — Slash-command definitions (/api-endpoint, /component, etc.)
-  guidelines/        — Coding standards (naming, function parameters, data transfer)
-  templates/         — Code templates (controller, service, schema, component, etc.)
+    engineering/     - Backend, frontend, DevOps, mobile, AI, coordinator, approver agents
+    product/         - Product management agents
+  commands/          - Slash-command definitions (/api-endpoint, /component, etc.)
+  guidelines/        - Coding standards (naming, function parameters, data transfer)
+  templates/         - Code templates (controller, service, schema, component, etc.)
 
-runtime/             — Execution configuration
-  agents/            — Agent runtime configs (model, skills, persona references)
-  pipelines/         — Multi-agent workflow definitions
-  skills/            — Skill manifests (filesystem, git, docker)
-  execution/         — Approval and logging policies
-  git/               — Branch protection policy
-  mcp/               — MCP server configs (filesystem, docker)
-  scripts/           — run-pipeline.sh, approve.sh
-  state/             — Active run state (active-run.json)
+runtime/             - Execution configuration
+  agents/            - Agent runtime configs (model, skills, persona references)
+  pipelines/         - Multi-agent workflow definitions
+  skills/            - Skill manifests (filesystem, git, docker)
+  execution/         - Approval and logging policies
+  git/               - Branch protection policy
+  mcp/               - MCP server configs (filesystem, docker)
+  scripts/           - run-pipeline.sh, approve.sh
+  state/             - Active run state (active-run.json)
 ```
 
 ## How to Load Context
